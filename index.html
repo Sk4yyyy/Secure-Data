@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecureData — Seguridad, Borrado y Privacidad de Datos</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#hero">
+      <span class="brand-icon">⬡</span> SecureData
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#section-31">3.1 Gestión</a></li>
+        <li class="nav-item"><a class="nav-link" href="#section-32">3.2 Borrado</a></li>
+        <li class="nav-item"><a class="nav-link" href="#section-33">3.3 DLP</a></li>
+        <li class="nav-item"><a class="nav-link" href="#section-34">3.4 Privacidad</a></li>
+        <li class="nav-item"><a class="nav-link nav-cta" href="#tutoriales">Tutoriales</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="container hero-content">
+    <div class="hero-badge">Proyecto Final · Seguridad Informática</div>
+    <h1 class="hero-title">Seguridad, Borrado<br>y Privacidad de Datos</h1>
+    <p class="hero-sub">Aprende las técnicas y metodologías para proteger, eliminar y gestionar datos de forma segura. Explora tutoriales interactivos basados en entornos reales.</p>
+    <div class="hero-actions">
+      <a href="#tutoriales" class="btn-primary-hero">Ir a Tutoriales</a>
+      <a href="#section-31" class="btn-ghost-hero">Ver Teoría</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><span class="stat-num">4</span><span class="stat-label">Módulos</span></div>
+      <div class="stat-item"><span class="stat-num">3</span><span class="stat-label">Tutoriales</span></div>
+      <div class="stat-item"><span class="stat-num">100%</span><span class="stat-label">Interactivo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ÍNDICE DE MÓDULOS -->
+<section class="modules-index">
+  <div class="container">
+    <div class="modules-grid">
+      <a href="#section-31" class="module-card">
+        <div class="module-num">3.1</div>
+        <div class="module-title">Seguridad en la Gestión de Datos</div>
+        <div class="module-sub">Políticas de acceso y auditoría</div>
+        <div class="module-arrow">→</div>
+      </a>
+      <a href="#section-32" class="module-card">
+        <div class="module-num">3.2</div>
+        <div class="module-title">Borrado y Destrucción de Datos</div>
+        <div class="module-sub">Borrado seguro · Remanencia</div>
+        <div class="module-arrow">→</div>
+      </a>
+      <a href="#section-33" class="module-card">
+        <div class="module-num">3.3</div>
+        <div class="module-title">Prevención de Filtración (DLP)</div>
+        <div class="module-sub">Datos en uso, tránsito y reposo</div>
+        <div class="module-arrow">→</div>
+      </a>
+      <a href="#section-34" class="module-card">
+        <div class="module-num">3.4</div>
+        <div class="module-title">Privacidad de Datos</div>
+        <div class="module-sub">Principios · RGPD · Derechos</div>
+        <div class="module-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 3.1
+     ============================================================ -->
+<section id="section-31" class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Módulo 3.1</span>
+      <h2>Seguridad en la Gestión de Datos</h2>
+      <p class="section-desc">La seguridad en la gestión de datos es el conjunto de prácticas y tecnologías diseñadas para proteger la información contra accesos no autorizados, corrupción o robo durante todo su ciclo de vida.</p>
+    </div>
+
+    <div class="content-grid">
+      <div class="theory-block">
+        <h3>¿Qué es?</h3>
+        <p>Esta disciplina es esencial para mantener la <strong>integridad</strong>, <strong>confidencialidad</strong> y <strong>disponibilidad</strong> (la famosa tríada CIA) de los activos de información en cualquier infraestructura tecnológica.</p>
+
+        <div class="cia-triad">
+          <div class="cia-item cia-c">
+            <div class="cia-icon">🔒</div>
+            <div class="cia-label">Confidencialidad</div>
+            <div class="cia-desc">Solo los autorizados acceden</div>
+          </div>
+          <div class="cia-item cia-i">
+            <div class="cia-icon">✓</div>
+            <div class="cia-label">Integridad</div>
+            <div class="cia-desc">Datos sin alteraciones</div>
+          </div>
+          <div class="cia-item cia-a">
+            <div class="cia-icon">⚡</div>
+            <div class="cia-label">Disponibilidad</div>
+            <div class="cia-desc">Acceso cuando se necesita</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="theory-block">
+        <h3>3.1.1 Políticas de Acceso y Auditoría</h3>
+        <p>Las políticas de acceso determinan quién puede interactuar con los datos y bajo qué circunstancias.</p>
+        <div class="concept-list">
+          <div class="concept-item">
+            <span class="concept-tag">PoLP</span>
+            <div>
+              <strong>Principio de Mínimo Privilegio</strong>
+              <p>Los usuarios solo deben tener los permisos estrictamente necesarios para sus funciones.</p>
+            </div>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">RBAC</span>
+            <div>
+              <strong>Control de Acceso Basado en Roles</strong>
+              <p>Los permisos se asignan a roles operativos en lugar de a individuos específicos.</p>
+            </div>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">AUDIT</span>
+            <div>
+              <strong>Auditoría continua (Logs)</strong>
+              <p>Registro inmutable de "quién, qué, cuándo y dónde" para cada acceso a datos sensibles (marco NIST).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comando de permisos en Linux -->
+    <div class="cmd-showcase">
+      <div class="cmd-title">Comandos clave en Linux — Gestión de permisos</div>
+      <div class="cmd-table">
+        <div class="cmd-row">
+          <code>chmod 750 /datos</code>
+          <span>Propietario: rwx · Grupo: r-x · Otros: ---</span>
+        </div>
+        <div class="cmd-row">
+          <code>chown usuario:grupo /datos</code>
+          <span>Asigna propietario y grupo al directorio</span>
+        </div>
+        <div class="cmd-row">
+          <code>ls -la /datos</code>
+          <span>Lista archivos con permisos detallados</span>
+        </div>
+        <div class="cmd-row">
+          <code>auditctl -w /datos -p rwxa</code>
+          <span>Activa auditoría de lectura/escritura/ejecución</span>
+        </div>
+        <div class="cmd-row">
+          <code>ausearch -f /datos</code>
+          <span>Busca en los registros de auditoría del archivo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 3.2
+     ============================================================ -->
+<section id="section-32" class="content-section alt-bg">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Módulo 3.2</span>
+      <h2>Técnicas de Borrado y Destrucción de Datos</h2>
+      <p class="section-desc">La simple eliminación de un archivo (<code>rm</code>) no destruye la información. Únicamente elimina la referencia al archivo, dejando los datos intactos en el medio físico.</p>
+    </div>
+
+    <div class="content-grid">
+      <div class="theory-block">
+        <h3>3.2.1 Borrado Seguro (Saneamiento Lógico)</h3>
+        <p>Utiliza algoritmos que sobrescriben datos originales de forma repetitiva con ceros, unos o patrones pseudoaleatorios.</p>
+
+        <div class="standard-box">
+          <div class="standard-title">Estándar DoD 5220.22-M</div>
+          <p>Del Departamento de Defensa de EE.UU. Recomienda múltiples pasadas de sobrescritura para garantizar la imposibilidad de recuperación magnética.</p>
+        </div>
+
+        <div class="cmd-table mt-3">
+          <div class="cmd-title">Herramientas en Linux</div>
+          <div class="cmd-row">
+            <code>shred -u -z -n 3 archivo.txt</code>
+            <span>3 pasadas + ceros + elimina referencia</span>
+          </div>
+          <div class="cmd-row">
+            <code>scrub -p dod /dev/sdX</code>
+            <span>Patrones DoD para disco completo</span>
+          </div>
+          <div class="cmd-row">
+            <code>hdparm --security-erase /dev/sdX</code>
+            <span>Secure Erase nativo para HDD</span>
+          </div>
+          <div class="cmd-row">
+            <code>nvme format -s1 /dev/nvme0</code>
+            <span>Secure Erase nativo para SSD NVMe</span>
+          </div>
+        </div>
+
+        <div class="alert-info-box mt-3">
+          <strong>⚠ SSD vs HDD:</strong> En unidades SSD el borrado múltiple es ineficaz por el <em>Wear Leveling</em>. Se recomienda <strong>Crypto Shredding</strong>: cifrar el disco y destruir la clave de descifrado.
+        </div>
+      </div>
+
+      <div class="theory-block">
+        <h3>3.2.2 Remanencia de Memoria y Riesgos</h3>
+        <p>La <strong>remanencia de datos</strong> es la representación residual de información que permanece incluso después de intentos de eliminación.</p>
+
+        <div class="risk-cards">
+          <div class="risk-card">
+            <div class="risk-header">HDD (Discos Magnéticos)</div>
+            <p>La <strong>Microscopía de Fuerza Magnética (MFM)</strong> puede, en teoría, leer capas previas de datos sobrescritos si no se aplicaron suficientes pasadas.</p>
+            <div class="risk-solution">✔ Solución: múltiples pasadas con <code>shred</code> o destrucción física</div>
+          </div>
+          <div class="risk-card">
+            <div class="risk-header">SSD / Memoria Flash</div>
+            <p>El algoritmo <strong>Wear Leveling</strong> mueve datos internamente. Los comandos estándar no alcanzan todos los sectores físicos.</p>
+            <div class="risk-solution">✔ Solución: Crypto Shredding o Secure Erase nativo</div>
+          </div>
+        </div>
+
+        <div class="destruction-methods mt-3">
+          <div class="dest-title">Destrucción Física (NIST 800-88)</div>
+          <div class="dest-grid">
+            <div class="dest-item">🔥 Incineración</div>
+            <div class="dest-item">🧲 Desmagnetización</div>
+            <div class="dest-item">⚙️ Trituración mecánica</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 3.3
+     ============================================================ -->
+<section id="section-33" class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Módulo 3.3</span>
+      <h2>Prevención de Filtración de Datos (DLP)</h2>
+      <p class="section-desc">Data Loss Prevention (DLP) comprende estrategias y herramientas para identificar, clasificar y proteger la información sensible, evitando su exfiltración o destrucción accidental.</p>
+    </div>
+
+    <div class="dlp-states">
+      <div class="dlp-state">
+        <div class="dlp-icon">💻</div>
+        <div class="dlp-state-title">Datos en Uso</div>
+        <p>Monitoreo de aplicaciones en endpoints para evitar copiar y pegar, impresiones no autorizadas o transferencias a memorias USB.</p>
+        <div class="dlp-examples">
+          <span>Portapapeles</span>
+          <span>Impresión</span>
+          <span>USB</span>
+        </div>
+      </div>
+      <div class="dlp-arrow">→</div>
+      <div class="dlp-state">
+        <div class="dlp-icon">🌐</div>
+        <div class="dlp-state-title">Datos en Movimiento</div>
+        <p>Análisis del tráfico de red: correos electrónicos, subidas a la nube y transferencias web en busca de información confidencial.</p>
+        <div class="dlp-examples">
+          <span>Email</span>
+          <span>HTTP/S</span>
+          <span>FTP</span>
+        </div>
+      </div>
+      <div class="dlp-arrow">→</div>
+      <div class="dlp-state">
+        <div class="dlp-icon">🗄️</div>
+        <div class="dlp-state-title">Datos en Reposo</div>
+        <p>Escaneo continuo de bases de datos y repositorios para identificar datos sensibles mal almacenados o con permisos excesivos.</p>
+        <div class="dlp-examples">
+          <span>Bases de datos</span>
+          <span>Nube</span>
+          <span>Archivos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 3.4
+     ============================================================ -->
+<section id="section-34" class="content-section alt-bg">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Módulo 3.4</span>
+      <h2>Privacidad de Datos</h2>
+      <p class="section-desc">La privacidad de datos se centra en el manejo adecuado de la información personal, garantizando los derechos de los individuos conforme a normativas internacionales.</p>
+    </div>
+
+    <div class="privacy-principles">
+      <div class="principle-card">
+        <div class="principle-num">01</div>
+        <div class="principle-title">Transparencia y Consentimiento</div>
+        <p>Informar claramente a los usuarios qué datos se recopilan, con qué propósito, y obtener su consentimiento explícito antes de cualquier tratamiento.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-num">02</div>
+        <div class="principle-title">Limitación y Minimización</div>
+        <p>Recopilar únicamente los datos estrictamente necesarios para el propósito declarado y no utilizarlos para fines incompatibles.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-num">03</div>
+        <div class="principle-title">Privacy by Design</div>
+        <p>Integrar las consideraciones de privacidad en la arquitectura de los sistemas desde su concepción, no como un añadido posterior.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-num">04</div>
+        <div class="principle-title">Derechos de los Titulares</div>
+        <p>Proveer mecanismos para que los usuarios puedan acceder, corregir, portar o solicitar la eliminación de su información personal (derecho al olvido).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TUTORIALES INTERACTIVOS
+     ============================================================ -->
+<section id="tutoriales" class="content-section tutorials-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Laboratorio</span>
+      <h2>Tutoriales Interactivos</h2>
+      <p class="section-desc">Practica los conceptos teóricos en simuladores web. Completa cada actividad y valida tu comprensión.</p>
+    </div>
+
+    <!-- ===== TUTORIAL 1 ===== -->
+    <div class="tutorial-card" id="tut1">
+      <div class="tutorial-header">
+        <div class="tutorial-num">Tutorial 1</div>
+        <div class="tutorial-title">Configuración de Políticas de Acceso en Linux</div>
+        <div class="tutorial-obj"><strong>Objetivo:</strong> Comprender la asignación de permisos y el Principio de Mínimo Privilegio.</div>
+      </div>
+
+      <div class="tutorial-steps">
+        <div class="step-list" id="tut1-steps">
+          <div class="step-item" data-step="1">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <div class="step-title">Crear directorio para datos sensibles</div>
+              <div class="step-cmd">mkdir /datos_financieros</div>
+              <p class="step-desc">Creamos un directorio dedicado a información financiera sensible.</p>
+            </div>
+          </div>
+          <div class="step-item" data-step="2">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <div class="step-title">Asignar propietario y grupo</div>
+              <div class="step-cmd">chown auditor:finanzas /datos_financieros</div>
+              <p class="step-desc">El usuario <code>auditor</code> es el propietario; el grupo <code>finanzas</code> tendrá acceso de lectura.</p>
+            </div>
+          </div>
+          <div class="step-item" data-step="3">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <div class="step-title">Configurar permisos estrictos (750)</div>
+              <div class="step-cmd">chmod 750 /datos_financieros</div>
+              <p class="step-desc">Propietario: rwx (7) · Grupo: r-x (5) · Otros: --- (0)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulador interactivo T1 -->
+        <div class="simulator" id="sim1">
+          <div class="sim-title">⬡ Simulador de Acceso — /datos_financieros</div>
+          <div class="sim-desc">Selecciona un usuario e intenta acceder al directorio para ver cómo responde el sistema.</div>
+
+          <div class="sim-controls">
+            <div class="user-selector">
+              <button class="user-btn active" data-user="auditor" data-access="true">auditor</button>
+              <button class="user-btn" data-user="finanzas_user" data-access="read">finanzas_user</button>
+              <button class="user-btn" data-user="invitado" data-access="false">invitado</button>
+              <button class="user-btn" data-user="root" data-access="true">root</button>
+            </div>
+            <button class="sim-btn" id="btn-access1" onclick="simulateAccess()">Intentar acceso →</button>
+          </div>
+
+          <div class="terminal" id="terminal1">
+            <div class="term-prompt">$</div>
+            <div class="term-hint">Selecciona un usuario y presiona "Intentar acceso"</div>
+          </div>
+
+          <div class="perms-visual">
+            <div class="perm-block perm-owner">
+              <div class="perm-label">Propietario (auditor)</div>
+              <div class="perm-bits">
+                <span class="bit on">r</span><span class="bit on">w</span><span class="bit on">x</span>
+              </div>
+              <div class="perm-val">7</div>
+            </div>
+            <div class="perm-block perm-group">
+              <div class="perm-label">Grupo (finanzas)</div>
+              <div class="perm-bits">
+                <span class="bit on">r</span><span class="bit off">-</span><span class="bit on">x</span>
+              </div>
+              <div class="perm-val">5</div>
+            </div>
+            <div class="perm-block perm-other">
+              <div class="perm-label">Otros</div>
+              <div class="perm-bits">
+                <span class="bit off">-</span><span class="bit off">-</span><span class="bit off">-</span>
+              </div>
+              <div class="perm-val">0</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== TUTORIAL 2 ===== -->
+    <div class="tutorial-card" id="tut2">
+      <div class="tutorial-header">
+        <div class="tutorial-num">Tutorial 2</div>
+        <div class="tutorial-title">Simulación de Borrado Seguro con Shred</div>
+        <div class="tutorial-obj"><strong>Objetivo:</strong> Visualizar la diferencia entre un borrado estándar (<code>rm</code>) y el borrado seguro.</div>
+      </div>
+
+      <div class="tutorial-steps">
+        <div class="step-list">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <div class="step-title">Crear archivo con datos confidenciales</div>
+              <div class="step-cmd">echo "Contraseñas de bases de datos: admin123" > secretos.txt</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <div class="step-title">Aplicar borrado seguro con shred</div>
+              <div class="step-cmd">shred -u -z -v -n 3 secretos.txt</div>
+              <p class="step-desc"><code>-n 3</code> = 3 pasadas · <code>-z</code> = pasada final de ceros · <code>-u</code> = elimina la referencia · <code>-v</code> = modo verbose</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulador interactivo T2 -->
+        <div class="simulator" id="sim2">
+          <div class="sim-title">⬡ Simulador de Disco — Borrado Seguro</div>
+          <div class="sim-desc">Observa cómo se sobrescriben los sectores del disco en cada pasada del comando shred.</div>
+
+          <div class="sim-controls">
+            <button class="user-btn active" id="btn-rm" onclick="selectDeleteMethod('rm')">rm (borrado estándar)</button>
+            <button class="user-btn" id="btn-shred" onclick="selectDeleteMethod('shred')">shred (borrado seguro)</button>
+            <button class="sim-btn" onclick="startShredSim()">Ejecutar →</button>
+          </div>
+
+          <!-- Disk grid -->
+          <div class="disk-container">
+            <div class="disk-label">Sectores del disco — secretos.txt</div>
+            <div class="disk-grid" id="diskGrid"></div>
+          </div>
+
+          <div class="shred-progress" id="shredProgress" style="display:none">
+            <div class="progress-bar-wrap">
+              <div class="progress-bar-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-label" id="progressLabel">Iniciando...</div>
+          </div>
+
+          <div class="terminal" id="terminal2" style="margin-top:1rem">
+            <div class="term-prompt">$</div>
+            <div class="term-hint">Selecciona el método y ejecuta</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== TUTORIAL 3 ===== -->
+    <div class="tutorial-card" id="tut3">
+      <div class="tutorial-header">
+        <div class="tutorial-num">Tutorial 3</div>
+        <div class="tutorial-title">Ejercicio de Clasificación y DLP</div>
+        <div class="tutorial-obj"><strong>Objetivo:</strong> Aprender a identificar datos sensibles y aplicar reglas DLP correctamente.</div>
+      </div>
+
+      <div class="tutorial-steps">
+        <div class="simulator" id="sim3">
+          <div class="sim-title">⬡ Bandeja de Salida — Simulador DLP</div>
+          <div class="sim-desc">Clasifica cada archivo arrastrándolo a la categoría correcta. Luego presiona "Enviar" para que el sistema DLP valide.</div>
+
+          <div class="dlp-simulator">
+            <!-- Archivos -->
+            <div class="dlp-inbox">
+              <div class="dlp-inbox-title">Archivos adjuntos</div>
+              <div id="fileList">
+                <div class="dlp-file" draggable="true" id="file1" data-type="publico" ondragstart="dragStart(event)">
+                  <span class="file-icon">📄</span>
+                  <div>
+                    <div class="file-name">Menú de la cafetería</div>
+                    <div class="file-meta">menu_semana.pdf · 48 KB</div>
+                  </div>
+                </div>
+                <div class="dlp-file" draggable="true" id="file2" data-type="restringido" ondragstart="dragStart(event)">
+                  <span class="file-icon">📊</span>
+                  <div>
+                    <div class="file-name">Reporte de ventas con tarjetas de crédito</div>
+                    <div class="file-meta">ventas_Q3_cc.xlsx · 2.1 MB</div>
+                  </div>
+                </div>
+                <div class="dlp-file" draggable="true" id="file3" data-type="confidencial" ondragstart="dragStart(event)">
+                  <span class="file-icon">💻</span>
+                  <div>
+                    <div class="file-name">Código fuente interno</div>
+                    <div class="file-meta">core_engine_v2.zip · 15.4 MB</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Categorías drop zones -->
+            <div class="dlp-categories">
+              <div class="dlp-cat cat-public" id="cat-publico" ondrop="drop(event)" ondragover="allowDrop(event)" data-cat="publico">
+                <div class="cat-label">🟢 Público</div>
+                <div class="cat-desc">Sin restricciones de distribución</div>
+                <div class="cat-drop-zone">Arrastra aquí</div>
+                <div class="cat-files" id="dropped-publico"></div>
+              </div>
+              <div class="dlp-cat cat-conf" id="cat-confidencial" ondrop="drop(event)" ondragover="allowDrop(event)" data-cat="confidencial">
+                <div class="cat-label">🟡 Confidencial</div>
+                <div class="cat-desc">Uso interno, distribución limitada</div>
+                <div class="cat-drop-zone">Arrastra aquí</div>
+                <div class="cat-files" id="dropped-confidencial"></div>
+              </div>
+              <div class="dlp-cat cat-restr" id="cat-restringido" ondrop="drop(event)" ondragover="allowDrop(event)" data-cat="restringido">
+                <div class="cat-label">🔴 Restringido</div>
+                <div class="cat-desc">Datos sensibles, acceso muy limitado</div>
+                <div class="cat-drop-zone">Arrastra aquí</div>
+                <div class="cat-files" id="dropped-restringido"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-controls" style="margin-top:1.5rem">
+            <button class="sim-btn" onclick="sendEmail()">📤 Enviar correo →</button>
+            <button class="user-btn" onclick="resetDLP()">↺ Reiniciar</button>
+          </div>
+
+          <div class="dlp-result" id="dlpResult" style="display:none"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BIBLIOGRAFÍA -->
+<section class="biblio-section">
+  <div class="container">
+    <h3>Bibliografía</h3>
+    <ul class="biblio-list">
+      <li>Executive Office of the President of the United States. (2020). <em>Annual Report to Congress FY2019: Federal Information Security Modernization Act.</em></li>
+      <li>Exit Technologies. (2015). <em>Cómo borrar un disco duro y las normativas DoD 5220.22-M.</em></li>
+      <li>Fortinet. (s.f.). <em>6 steps to implementing a data loss prevention (DLP) strategy.</em></li>
+      <li>CrowdStrike. (2025). <em>What Is Data Loss Prevention (DLP)?</em></li>
+      <li>IBM. (s.f.). <em>What Is Data Privacy? Principles and Policies.</em></li>
+      <li>Secure Controls Framework. (s.f.). <em>Data Privacy Management Principles (DPMP).</em></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">⬡ SecureData</div>
+      <div class="footer-info">Proyecto Final · Seguridad Informática · 2025</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
